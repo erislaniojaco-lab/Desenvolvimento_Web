@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SAEPD - Sistema de Acompanhamento Escolar para Pais e Docentes">
+    <title>SAEPD - Sistema de Acompanhamento Escolar</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="#inicio" class="brand" aria-label="Ir para o início">
+        <img src="ARQUIVOS/logo.png" alt="SAEPD - Sistema de Acompanhamento Escolar">
+    </a>
+
+    <a href="#contato" class="btn-acessar">
+        <span class="lock" aria-hidden="true">
+            <img src="ARQUIVOS/padlock.png" alt="" class="lock-normal">
+            <img src="ARQUIVOS/cadeado.png" alt="" class="lock-hover">
+        </span>
+        ACESSAR
+    </a>
+</header>
+
+<main id="inicio">
+    <section class="banner" aria-label="Apresentação do SAEPD">
+        <img src="ARQUIVOS/img1.png" alt="Professor, aluno e responsável acompanhando atividade escolar">
+
+        <div class="banner1">
+            <div class="estrela" aria-hidden="true">★</div>
+            <div>
+                <h1>Mais proximidade entre família e escola</h1>
+                <p>Facilitando o acompanhamento escolar com praticidade, transparência e comunicação eficiente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sobre" aria-label="Funcionalidades do sistema">
+        <article class="cards">
+            <div class="icon">
+                <img src="ARQUIVOS/document.png" alt="Documento">
+            </div>
+            <p>Acesse informações profissionais, documentos e histórico funcional de forma rápida e organizada.</p>
+            <a href="#contato" class="seta" aria-label="Saiba mais sobre informações e documentos">
+                <img src="ARQUIVOS/right.png" alt="">
+            </a>
+        </article>
+
+        <article class="cards">
+            <div class="icon">
+                <img src="ARQUIVOS/calendario.png" alt="Calendário">
+            </div>
+            <p>Visualize eventos escolares, datas importantes e acompanhe o planejamento letivo.</p>
+            <a href="#contato" class="seta" aria-label="Saiba mais sobre eventos escolares">
+                <img src="ARQUIVOS/right.png" alt="">
+            </a>
+        </article>
+
+        <article class="cards">
+            <div class="icon">
+                <img src="ARQUIVOS/clock.png" alt="Horário">
+            </div>
+            <p>Consulte seus horários de aula de maneira simples, organizada e automatizada.</p>
+            <a href="#contato" class="seta" aria-label="Saiba mais sobre horários">
+                <img src="ARQUIVOS/right.png" alt="">
+            </a>
+        </article>
+
+        <article class="cards">
+            <div class="icon">
+                <img src="ARQUIVOS/team.png" alt="Equipe escolar">
+            </div>
+            <p>Tenha acesso às informações das turmas e acompanhe seus alunos com facilidade.</p>
+            <a href="#contato" class="seta" aria-label="Saiba mais sobre turmas e alunos">
+                <img src="ARQUIVOS/right.png" alt="">
+            </a>
+        </article>
+    </section>
+
+    <section class="faq" id="duvidas" aria-labelledby="faqTitulo">
+        <div class="section-heading">
+            <span>SAEPD</span>
+            <h2 id="faqTitulo">Dúvidas frequentes</h2>
+            <p>Confira algumas informações rápidas sobre o sistema.</p>
+        </div>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Como faço para acessar o SAEPD?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                    <p>Utilize o botão “ACESSAR” no topo da página para iniciar o acesso ao sistema.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Quem pode utilizar o sistema?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                    <p>O SAEPD foi pensado para aproximar pais, responsáveis e docentes do acompanhamento da vida escolar.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>Posso enviar uma dúvida ou sugestão?</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                    <p>Sim. Utilize o formulário abaixo para enviar uma solicitação, dúvida, sugestão ou pedido de informação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contato" id="contato" aria-labelledby="contatoTitulo">
+        <div class="contato-container">
+            <div class="contato-info">
+                <span class="section-tag">FALE CONOSCO</span>
+                <h2 id="contatoTitulo">Entre em contato</h2>
+                <p>Tem alguma dúvida, sugestão ou precisa de informações? Envie uma mensagem para a equipe responsável pelo SAEPD.</p>
+                <div class="contato-destaque">
+                    <div class="contato-icon">✉</div>
+                    <div>
+                        <strong>Atendimento escolar</strong>
+                        <span>Responderemos sua solicitação assim que possível.</span>
+                    </div>
+                </div>
+            </div>
+
+            <form id="formContato" class="formulario" novalidate>
+                <div class="campo">
+                    <label for="nome">Nome completo <span>*</span></label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name">
+                    <small class="erro" id="erroNome"></small>
+                </div>
+
+                <div class="form-row">
+                    <div class="campo">
+                        <label for="email">E-mail <span>*</span></label>
+                        <input type="email" id="email" name="email" placeholder="exemplo@email.com" autocomplete="email">
+                        <small class="erro" id="erroEmail"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone <span>*</span></label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" autocomplete="tel" inputmode="tel">
+                        <small class="erro" id="erroTelefone"></small>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="assunto">Assunto <span>*</span></label>
+                    <select id="assunto" name="assunto">
+                        <option value="">Selecione uma opção</option>
+                        <option value="duvida">Dúvida</option>
+                        <option value="sugestao">Sugestão</option>
+                        <option value="problema">Relatar problema</option>
+                        <option value="informacao">Solicitação de informação</option>
+                    </select>
+                    <small class="erro" id="erroAssunto"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem <span>*</span></label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+                    <small class="erro" id="erroMensagem"></small>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar solicitação</button>
+                <div id="mensagemSucesso" class="mensagem-sucesso" role="status" aria-live="polite"></div>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="rodape">
+    <div>
+        <strong>♙ Seguro • Confiável • Transparente</strong>
+        <span>SAEPD - Sistema de Acompanhamento Escolar para Pais e Docentes</span>
+    </div>
+    <div>© 2026 SAEPD. Todos os direitos reservados.</div>
+</footer>
+
+<script src="JS/js.js"></script>
+</body>
+</html>
