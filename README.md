@@ -1,7 +1,6 @@
 # Desenvolvimento_Web
 # SAEPD - Sistema de Acompanhamento Escolar para Pais e Docentes
 
-![SAEPD](ARQUIVOS/logo.png)
 
 ## 📚 Sobre o Projeto
 
